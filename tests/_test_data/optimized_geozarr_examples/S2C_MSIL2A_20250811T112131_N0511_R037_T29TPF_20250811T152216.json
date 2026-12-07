@@ -3722,34 +3722,6 @@
                     "scl": {
                       "attributes": {
                         "_FillValue": 0,
-                        "flag_meanings": [
-                          "NO_DATA",
-                          "SATURATED_OR_DEFECTIVE",
-                          "CAST_SHADOWS",
-                          "CLOUD_SHADOWS",
-                          "VEGETATION",
-                          "NOT_VEGETATED",
-                          "WATER",
-                          "UNCLASSIFIED",
-                          "CLOUD_MEDIUM_PROBABILITY",
-                          "CLOUD_HIGH_PROBABILITY",
-                          "THIN_CIRRUS",
-                          "SNOW_ICE"
-                        ],
-                        "flag_values": [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11
-                        ],
                         "grid_mapping": "spatial_ref",
                         "proj:bbox": [
                           600000.0,
@@ -3994,34 +3966,6 @@
                     "scl": {
                       "attributes": {
                         "_FillValue": 0,
-                        "flag_meanings": [
-                          "NO_DATA",
-                          "SATURATED_OR_DEFECTIVE",
-                          "CAST_SHADOWS",
-                          "CLOUD_SHADOWS",
-                          "VEGETATION",
-                          "NOT_VEGETATED",
-                          "WATER",
-                          "UNCLASSIFIED",
-                          "CLOUD_MEDIUM_PROBABILITY",
-                          "CLOUD_HIGH_PROBABILITY",
-                          "THIN_CIRRUS",
-                          "SNOW_ICE"
-                        ],
-                        "flag_values": [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11
-                        ],
                         "grid_mapping": "spatial_ref",
                         "proj:bbox": [
                           600000.0,
@@ -4296,34 +4240,6 @@
                     "scl": {
                       "attributes": {
                         "_FillValue": 0,
-                        "flag_meanings": [
-                          "NO_DATA",
-                          "SATURATED_OR_DEFECTIVE",
-                          "CAST_SHADOWS",
-                          "CLOUD_SHADOWS",
-                          "VEGETATION",
-                          "NOT_VEGETATED",
-                          "WATER",
-                          "UNCLASSIFIED",
-                          "CLOUD_MEDIUM_PROBABILITY",
-                          "CLOUD_HIGH_PROBABILITY",
-                          "THIN_CIRRUS",
-                          "SNOW_ICE"
-                        ],
-                        "flag_values": [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11
-                        ],
                         "grid_mapping": "spatial_ref",
                         "proj:bbox": [
                           600000.0,
@@ -4568,34 +4484,6 @@
                     "scl": {
                       "attributes": {
                         "_FillValue": 0,
-                        "flag_meanings": [
-                          "NO_DATA",
-                          "SATURATED_OR_DEFECTIVE",
-                          "CAST_SHADOWS",
-                          "CLOUD_SHADOWS",
-                          "VEGETATION",
-                          "NOT_VEGETATED",
-                          "WATER",
-                          "UNCLASSIFIED",
-                          "CLOUD_MEDIUM_PROBABILITY",
-                          "CLOUD_HIGH_PROBABILITY",
-                          "THIN_CIRRUS",
-                          "SNOW_ICE"
-                        ],
-                        "flag_values": [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11
-                        ],
                         "grid_mapping": "spatial_ref",
                         "proj:bbox": [
                           600000.0,
@@ -4870,34 +4758,6 @@
                     "scl": {
                       "attributes": {
                         "_FillValue": 0,
-                        "flag_meanings": [
-                          "NO_DATA",
-                          "SATURATED_OR_DEFECTIVE",
-                          "CAST_SHADOWS",
-                          "CLOUD_SHADOWS",
-                          "VEGETATION",
-                          "NOT_VEGETATED",
-                          "WATER",
-                          "UNCLASSIFIED",
-                          "CLOUD_MEDIUM_PROBABILITY",
-                          "CLOUD_HIGH_PROBABILITY",
-                          "THIN_CIRRUS",
-                          "SNOW_ICE"
-                        ],
-                        "flag_values": [
-                          0,
-                          1,
-                          2,
-                          3,
-                          4,
-                          5,
-                          6,
-                          7,
-                          8,
-                          9,
-                          10,
-                          11
-                        ],
                         "grid_mapping": "spatial_ref",
                         "proj:bbox": [
                           600000.0,
